@@ -1,4 +1,4 @@
-# `<name of application here>`
+# `ChairBnB`
 
 ## Link to Live Site
 https://lukes-chairbnb.onrender.com/
