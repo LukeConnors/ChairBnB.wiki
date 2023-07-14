@@ -4,7 +4,7 @@
 https://lukes-chairbnb.onrender.com/
 
 ## Database Schema Design
-<a href="https://dbdiagram.io/d/640a7f7e296d97641d86d43e" target="_blank">Database Schema</a>
+<a href="https://dbdiagram.io/d/640a7f7e296d97641d86d43e" target="_blank" rel="noopener noreferrer">Database Schema</a>
 
 ## API Documentation
 
