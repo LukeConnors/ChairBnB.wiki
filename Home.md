@@ -3,3 +3,5 @@ Welcome to the ChairBnB wiki!
 [Database Schema](https://github.com/LukeConnors/ChairBnB/wiki/Database-Schema)
 
 [Backend Database API Documentation](https://github.com/LukeConnors/ChairBnB/wiki/Backend-API-Documentation)
+
+[Front End Routes](https://github.com/LukeConnors/ChairBnB/wiki/Front-End-Routes)
