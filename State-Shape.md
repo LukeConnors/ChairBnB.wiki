@@ -14,3 +14,12 @@ session: {
 user: {}
 }
 `
+
+## Spots Slice of State
+`
+spots: {
+session: {},
+spots: {key{}...key{}...key
+detailedSpot: {}
+}
+`
