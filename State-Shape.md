@@ -21,3 +21,9 @@ spots: {
 detailedSpot: {}
 }
 `
+
+## Overall Shape
+`
+reviews: {
+}
+`
