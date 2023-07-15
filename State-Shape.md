@@ -24,6 +24,5 @@ detailedSpot: {}
 
 ## Overall Shape
 `
-reviews: {
-}
+reviews: {}
 `
