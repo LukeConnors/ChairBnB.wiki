@@ -18,8 +18,6 @@ user: {}
 ## Spots Slice of State
 `
 spots: {
-session: {},
-spots: {
 detailedSpot: {}
 }
 `
