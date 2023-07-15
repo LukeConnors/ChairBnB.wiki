@@ -1,9 +1,7 @@
-state: {
-      ui: {},
-      session: {},
-      events: {},
-      genres: {},
-      user: {},
-      posts: {},
-      replies: {},
-}
+
+## Overall Shape
+`
+session: {},
+spots: {},
+reviews: {}
+`
