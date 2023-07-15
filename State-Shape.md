@@ -19,7 +19,7 @@ user: {}
 `
 spots: {
 session: {},
-spots: {key{}...key{}...key
+spots: {key{}...key{}...key{}
 detailedSpot: {}
 }
 `
