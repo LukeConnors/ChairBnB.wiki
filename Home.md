@@ -5,3 +5,5 @@ Welcome to the ChairBnB wiki!
 [Backend Database API Documentation](https://github.com/LukeConnors/ChairBnB/wiki/Backend-API-Documentation)
 
 [Front End Routes](https://github.com/LukeConnors/ChairBnB/wiki/Front-End-Routes)
+
+[State Shape](https://github.com/LukeConnors/ChairBnB/wiki/State-Shape)
