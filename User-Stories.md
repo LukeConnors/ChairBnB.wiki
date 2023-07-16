@@ -25,3 +25,19 @@
 * As an authenticated user, when viewing a spot's details, I want to leave a review about that spot.
 * As an authenticated user, when posting a review, I want to set a star rating from 1 to 5.
 * As an authenticated user, when posting a review, if I forgot to enter text or a rating for the message, I want to see a friendly error.
+
+# Manage Spots
+* As an authenticated user, I want to be able to view the spots I have posted in one place.
+* As an authenticated user, I want to be able to update a spot I posted.
+* As an authenticated user, I want to be able to delete a spot I posted.
+* As an authenticated user, if I have not posted any spots, I want to see a friendly message.
+
+# Update a Spot
+* As an authenticated user, I want to update a spot I created.
+
+# Delete a Spot
+* As an authenticated user, I want to delete a spot I created.
+* As an authenticated user, I want to be prompted to confirm deleting a spot before it happens.
+
+# Delete a Review
+* As an authenticated user, I want to be able to delete a review I posted.
