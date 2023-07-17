@@ -5,10 +5,10 @@
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/1166a616-6d07-43fa-a546-9cc9dad2685f)
 
 
-# Log in `/`
+# Log In `Any Page`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/ec7cb35e-742b-40a0-97ac-0533edc26f24)
 
-# Log Out `Any page`
+# Log Out `Any Page`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/4bbf4096-2d1e-4234-8ed6-052124468410)
 
 
