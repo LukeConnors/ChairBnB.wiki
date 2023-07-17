@@ -7,6 +7,10 @@
 # Create a New Spot `/newSpot`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/c0c22df2-a431-46f1-b7b4-9816128d1758)
 
+# Update a Spot `/editSpot`
+![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/41317192-3291-4fba-8e47-3f7ea5df5b84)
+
+
 # Manage Spots Page `/spots/current`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/c2b87cd2-bc27-4cfd-a2ff-c34d8f6875f0)
 
