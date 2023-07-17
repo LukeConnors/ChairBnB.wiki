@@ -7,3 +7,7 @@ Welcome to the ChairBnB wiki!
 [Front End Routes](https://github.com/LukeConnors/ChairBnB/wiki/Front-End-Routes)
 
 [State Shape](https://github.com/LukeConnors/ChairBnB/wiki/State-Shape)
+
+[User Stories](https://github.com/LukeConnors/ChairBnB/wiki/User-Stories)
+
+[Wireframes](https://github.com/LukeConnors/ChairBnB/wiki/Wireframes)
