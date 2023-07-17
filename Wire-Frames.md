@@ -24,4 +24,8 @@
 # Post a Review `/spots/:spotId`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/024fa8f3-aabf-47e0-8876-66fa4dc7b5d8)
 
+# Delete a Review `/spots/:spotId`
+![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/dd81a48a-2719-4773-a030-51edc9f0c63c)
+
+
 
