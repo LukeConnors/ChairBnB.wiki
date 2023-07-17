@@ -4,6 +4,10 @@
 # Log in `/`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/ec7cb35e-742b-40a0-97ac-0533edc26f24)
 
+# Log Out `Any page`
+![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/4bbf4096-2d1e-4234-8ed6-052124468410)
+
+
 # Create a New Spot `/newSpot`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/c0c22df2-a431-46f1-b7b4-9816128d1758)
 
