@@ -1,6 +1,10 @@
 # Home `/`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/f9de718f-35df-4c90-8cdd-f1fe834b8064)
 
+# Sign Up `Any Page`
+![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/1166a616-6d07-43fa-a546-9cc9dad2685f)
+
+
 # Log in `/`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/ec7cb35e-742b-40a0-97ac-0533edc26f24)
 
