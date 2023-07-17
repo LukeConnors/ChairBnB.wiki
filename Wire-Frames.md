@@ -14,6 +14,9 @@
 # Manage Spots Page `/spots/current`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/c2b87cd2-bc27-4cfd-a2ff-c34d8f6875f0)
 
+# Delete a Spot `/spots/current` `/spots/:spotId`
+![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/6f59ed7e-1b67-4f16-85dc-7639b17b9368)
+
 
 # Spot Details Page `/spots/:spotId`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/049d6e09-c7a6-4929-8140-79cd86d39c54)
