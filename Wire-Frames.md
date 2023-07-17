@@ -7,10 +7,14 @@
 # Create a New Spot `/newSpot`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/c0c22df2-a431-46f1-b7b4-9816128d1758)
 
+# Manage Spots Page `/spots/current`
+![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/c2b87cd2-bc27-4cfd-a2ff-c34d8f6875f0)
+
 
 # Spot Details Page `/spots/:spotId`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/049d6e09-c7a6-4929-8140-79cd86d39c54)
 
 # Post a Review `/spots/:spotId`
 ![image](https://github.com/LukeConnors/ChairBnB/assets/114698808/024fa8f3-aabf-47e0-8876-66fa4dc7b5d8)
+
 
