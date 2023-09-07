@@ -45,14 +45,14 @@ correct role(s) or permission(s).
     }
     ```
 
-### Get the Current User
+### Get all users
 
-Returns the information about the current user that is logged in.
+Returns the information about the all users in a dictionary.
 
-* Require Authentication: true
+* Require Authentication: false
 * Request
   * Method: GET
-  * URL: '/users/current'
+  * URL: '/users/'
   * Body: none
 
 * Successful Response when there is a logged in user
@@ -63,25 +63,13 @@ Returns the information about the current user that is logged in.
 
     ```json
     {
-      "user": {
+      "users": {
         "id": 1,
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
         "username": "JohnSmith"
       }
-    }
-    ```
-
-* Successful Response when there is no logged in user
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "user": null
     }
     ```
 
@@ -93,14 +81,14 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: '/session'
+  * URL: '/auth/login'
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "credential": "john.smith@gmail.com",
+      "email": "john.smith@gmail.com",
       "password": "secret password"
     }
     ```
@@ -131,7 +119,7 @@ information.
 
     ```json
     {
-      "message": "Invalid credentials"
+      "errors": validation_errors_to_error_messages(form.errors)
     }
     ```
 
